@@ -264,6 +264,15 @@
     "note": "Same as Uranienborgveien 28"
   },
   {
+    "address": "Vulkan 3, Oslo",
+    "lat": 59.921859,
+    "lon": 10.752072,
+    "precision": "house",
+    "source": "nominatim",
+    "checked": "2026-12-01",
+    "osm": "node/4069242207"
+  },
+  {
     "address": "Vulkan 5, 0178 Oslo",
     "lat": 59.922253,
     "lon": 10.751749,

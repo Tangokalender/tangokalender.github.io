@@ -1,0 +1,43 @@
+{
+    "id": "loca-2026-12-01",
+    "title": "Loca!",
+    "types": [
+        "milonga"
+    ],
+    "status": "scheduled",
+    "series": null,
+    "start": "2026-12-01T20:00:00+01:00",
+    "end": "2026-12-02T00:00:00+01:00",
+    "venue": {
+        "name": "Smelteverket",
+        "address": "Vulkan 3",
+        "city": "Oslo"
+    },
+    "organizer": "Loca! Milonga",
+    "dj": null,
+    "teachers": [],
+    "price_nok": null,
+    "student_price_nok": null,
+    "class_price_nok": null,
+    "pay_what_you_can": true,
+    "description": "Spesialutgave på tirsdag! LOCA! er tilbake denne tirsdagen med en ny Noche Loca!\nVi holder de gode vibene i gang og skaper enda en fantastisk kveld sammen! 💃✨\nGled deg til en kveld med fantastisk musikk, varme abrazos, vakre tandas og den helt spesielle LOCA!-energien.\n🎶 Milonga: 20:00–24:00\nEt lite tips til nybegynnere: Vi starter kvelden rolig, slik at dansegulvet får varmes opp gradvis. Det skaper en avslappet og hyggelig atmosfære hvor også nybegynnere kan føle seg komfortable og bli med på dansen!\n🎟 Inngang: A la gorra – betal det du kan.\n📍 Sted: Smelteverket\nKom og dans, møt venner og nyt magien i kvelden. Vi ses! 💃🔥",
+    "lang": "en",
+    "translations": {
+        "nb": {
+            "description": "Special Tuesday edition! LOCA! returns this Tuesday with another Noche Loca! \nLet’s keep the good vibes rolling and create another beautiful night together. 💃✨\nExpect an evening full of incredible music, great embraces, beautiful tandas, and that special LOCA! energy.\n🎶 Milonga: 20:00–24:00\nEarly bird tip: We start the night softly to warm up the floor—making it a relaxed, welcoming environment for beginners to feel comfortable and join the dance!\n🎟 Entry: A la gorra (pay what you can)\n📍 Where: Smelteverket\nCome dance, connect with friends, and enjoy the magic of the night. See you there! 💃🔥"
+        }
+    },
+    "music_style": [
+        "traditional"
+    ],
+    "flyer_url": "https://github.com/user-attachments/assets/766e361a-530d-4770-810a-9fd921c39a7b",
+    "video": null,
+    "link": "https://fb.me/e/7THVvn2n9",
+    "source": "Innsendt via skjema",
+    "source_url": "https://github.com/Tangokalender/tangokalender.github.io/issues/225",
+    "published_date": "2026-12-01",
+    "first_seen": "2026-12-01",
+    "last_verified": "2026-12-01",
+    "crawl_timestamp": null,
+    "confidence": 1.0
+}
