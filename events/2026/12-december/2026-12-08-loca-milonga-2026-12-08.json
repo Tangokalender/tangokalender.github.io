@@ -1,0 +1,39 @@
+{
+    "id": "loca-milonga-2026-12-08",
+    "title": "Loca! Milonga",
+    "types": [
+        "milonga"
+    ],
+    "status": "scheduled",
+    "series": null,
+    "start": "2026-12-08T20:00:00+01:00",
+    "end": "2026-12-09T00:00:00+01:00",
+    "venue": {
+        "name": "Smelteverket",
+        "address": "Vulkan 5",
+        "city": "Oslo"
+    },
+    "organizer": "Loca!",
+    "dj": null,
+    "teachers": [],
+    "price_nok": null,
+    "student_price_nok": null,
+    "class_price_nok": null,
+    "pay_what_you_can": true,
+    "description": "✨ LOCA! Milonga – Tuesday, December 8 ✨\nSpecial Tuesday edition! \n🎶 Milonga: 20:00–24:00\nEarly bird tip: We start the night softly to warm up the floor—making it a relaxed, welcoming environment for beginners to feel comfortable and join the dance!\n🎟 Entry: A la gorra (pay what you can)\n📍 Where: Smelteverket\nCome dance, connect with friends, and enjoy the magic of the night. See you there!",
+    "lang": "en",
+    "translations": null,
+    "music_style": [
+        "traditional"
+    ],
+    "flyer_url": null,
+    "video": null,
+    "link": null,
+    "source": "Innsendt via skjema",
+    "source_url": "https://github.com/Tangokalender/tangokalender.github.io/issues/227",
+    "published_date": "2026-12-05",
+    "first_seen": "2026-12-05",
+    "last_verified": "2026-12-05",
+    "crawl_timestamp": null,
+    "confidence": 1.0
+}
