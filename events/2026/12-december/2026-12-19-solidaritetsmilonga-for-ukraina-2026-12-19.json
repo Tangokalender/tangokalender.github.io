@@ -14,7 +14,7 @@
         "city": "Oslo"
     },
     "organizer": "Audun Blokkum",
-    "dj": "TBA",
+    "dj": "Heidi Sævold",
     "teachers": [],
     "price_nok": null,
     "student_price_nok": null,
@@ -30,7 +30,7 @@
     "source_url": "https://github.com/Tangokalender/tangokalender.github.io/issues/121",
     "published_date": "2026-11-06",
     "first_seen": "2026-11-06",
-    "last_verified": "2026-12-05",
+    "last_verified": "2026-12-12",
     "crawl_timestamp": null,
     "confidence": 1.0
 }
