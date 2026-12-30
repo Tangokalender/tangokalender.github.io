@@ -1,0 +1,41 @@
+{
+    "id": "otv-neotangokurs-4-ukers-kurs-2027-01-24",
+    "title": "OTV Neotangokurs - 4 ukers kurs",
+    "types": [
+        "class"
+    ],
+    "status": "scheduled",
+    "series": "otv-neotangokurs-4-ukers-kurs",
+    "start": "2027-01-24T17:30:00+01:00",
+    "end": "2027-01-24T18:30:00+01:00",
+    "venue": {
+        "name": "Studio 64",
+        "address": "Kirkeveien 64A",
+        "city": "Oslo"
+    },
+    "organizer": "OTV",
+    "dj": null,
+    "teachers": [
+        "Memduk",
+        "Lie"
+    ],
+    "price_nok": 750,
+    "student_price_nok": null,
+    "class_price_nok": null,
+    "description": "OTV 4 ukers Neotangokurs med Memduk og Lie\n\nPris: 750,- inkludert 4 søndagspraktika\nPåmelding er nødvendig slik at vi kan få til nok ledere og følgere\n(Drop-in kr. 200,- per person er åpen kun for par)\n\nKursdato: 10.1, 24.1, 31.1og 7.2.\nKl 17:30 - 18:30\nPåmeldingsfrist: torsdag 7. jan 27\n\nVipps til OTV 92263\nPåmeldingsskjema: https://forms.gle/u35iaJKA7ua9NYs59\n\nSted: Kirkeveien 64A ( Inngangen er på T-bane stasjon)\nDet er kun tillatt å bruke dansesko med lærsåle/skinnsåler inne i dansesalen. Sko med gummisåler/plastikksåler er ikke tillatt selv om de er dansesko. Dette på grunn av de kan lage svarte striper. De svarte stripene er vanskelig å vaske bort.\n\nLitt om Neotango:\nNeotango er en moderne videreutvikling av argentinsk tango – både som dansestil og som musikk – der man kombinerer klassisk tangoteknikk med nyere musikk, friere improvisasjon og færre tradisjonelle regler\n\nMusikk:\nSjangere og lydbilde: Musikken henter inspirasjon fra tradisjonell tango, men blandes ofte med elektronika, elektrotango (som Gotan Project og Bajofondo), ambient, klassisk, jazz, blues og verdensmusikk.\nPionerer: Astor Piazzolla regnes som en sentral forgjenger for den moderne tangorevolusjonen (tango nuevo).\n\nDansen:\n• Bevegelser: Dansen bygger på standard tangobiotomekanikk og flyt på dansegulvet, men er mindre bundet av tradisjonelle milonga-regler og kleskoder.\n• Åpenhet: Den åpner for eksperimentering, fusjon med andre danseformer og friere tolkning av musikken",
+    "lang": "nb",
+    "translations": null,
+    "music_style": [
+        "alternative"
+    ],
+    "flyer_url": null,
+    "video": null,
+    "link": "https://fb.me/e/8cVc10IiS",
+    "source": "Innsendt via KI-skjema",
+    "source_url": "https://github.com/Tangokalender/tangokalender.github.io/issues/247",
+    "published_date": "2026-12-30",
+    "first_seen": "2026-12-30",
+    "last_verified": "2026-12-30",
+    "crawl_timestamp": null,
+    "confidence": 1.0
+}
