@@ -228,6 +228,15 @@
     "osm": "node/2790203301"
   },
   {
+    "address": "Thorvald Meyers gate 89, 0550 Oslo, Norway",
+    "lat": 59.9188,
+    "lon": 10.759222,
+    "precision": "house",
+    "source": "nominatim",
+    "checked": "2027-01-01",
+    "osm": "node/2790203301"
+  },
+  {
     "address": "Thulstrups gate 3, Oslo",
     "lat": 59.934267,
     "lon": 10.738153,

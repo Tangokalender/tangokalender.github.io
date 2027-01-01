@@ -1,0 +1,43 @@
+{
+    "id": "otra-milonga-2027-03-15",
+    "title": "Otra Milonga",
+    "types": [
+        "milonga"
+    ],
+    "status": "scheduled",
+    "series": "otra-milonga",
+    "start": "2027-03-15T20:00:00+01:00",
+    "end": "2027-03-15T23:59:00+01:00",
+    "venue": {
+        "name": "Nedre Løkka Cocktailbar",
+        "address": "Thorvald Meyers gate 89, 0550 Oslo, Norway",
+        "city": "Oslo"
+    },
+    "organizer": "Otro Tango",
+    "dj": null,
+    "teachers": [],
+    "price_nok": 100,
+    "student_price_nok": 0,
+    "class_price_nok": null,
+    "description": "Velkommen skal dere være på Otra Milonga!\nVi møtes på Nedre Løkka cocktailbar, i Thorvald Meyers gate 89 for å danse til alternativ og tradisjonell tango!\nFra kl 20 blir hele andre etasjen viet til tango, med danse- og sitteplass, servering i første etasje, og mulighet til å spille frem til midnatt, til siste danser orker, eller til de kaster oss ut.\nSjekk Facebookarrangementet for å se hvem styrer musikken, og dersom du er påmeldt et ukentlig tangokurs i Oslo (uavhengig av hvilket) kommer du inn gratis!\nVipps til #939057, kort eller kontant",
+    "lang": "nb",
+    "translations": {
+        "en": {
+            "description": "Welcome to Otra Milonga!\nWe meet at Nedre Løkka cocktailbar, at Thorvald Meyers gate 89, to dance to alternative and traditional tango!\nAs usual the milonga starts at 8pm. From then the whole second (wooden!) floor will be for us dancers, with dance floor and sitting places, bar on the first floor, and the chance to dance until midnight, until the last dancer drops, or until they throw us out.\nCheck out the Facebook event to see who is DJing, and if you currently are taking weekly tango classes in Oslo (no matter which course or school you're taking) you get in for free!\nCome and visit us!\nVipps to #939057, card or cash"
+        }
+    },
+    "music_style": [
+        "traditional",
+        "alternative"
+    ],
+    "flyer_url": null,
+    "video": null,
+    "link": "https://www.facebook.com/profile.php?id=61558724022336",
+    "source": "Innsendt via tabell",
+    "source_url": "https://github.com/Tangokalender/tangokalender.github.io/issues/251",
+    "published_date": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "last_verified": "2027-01-01",
+    "crawl_timestamp": null,
+    "confidence": 1.0
+}
