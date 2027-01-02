@@ -72,14 +72,6 @@
     "osm": "node/2788287632"
   },
   {
-    "address": "Josefinesgate 32, Oslo",
-    "lat": null,
-    "lon": null,
-    "precision": "none",
-    "source": "nominatim",
-    "checked": "2026-11-11"
-  },
-  {
     "address": "Karl Johans gt 1, Oslo",
     "lat": 59.911377,
     "lon": 10.749404,
@@ -98,37 +90,13 @@
     "osm": "node/2788528470"
   },
   {
-    "address": "Kristiandsand gate 2, Oslo",
-    "lat": null,
-    "lon": null,
-    "precision": "none",
-    "source": "nominatim",
-    "checked": "2026-11-11"
-  },
-  {
-    "address": "Kristiandsands gata 2, Oslo",
-    "lat": null,
-    "lon": null,
-    "precision": "none",
-    "source": "nominatim",
-    "checked": "2026-11-11"
-  },
-  {
-    "address": "Kristiandsands gate 2, Oslo",
-    "lat": null,
-    "lon": null,
-    "precision": "none",
-    "source": "nominatim",
-    "checked": "2026-11-11"
-  },
-  {
-    "address": "Kristiansandsgata 2, Oslo",
+    "address": "Kristiansands gate 2, 0463 Oslo",
     "lat": 59.938268,
     "lon": 10.752807,
     "precision": "house",
     "source": "manual",
     "checked": "2026-10-05",
-    "note": "Nominatim: «Kristiansands gate 2» (Sagene samfunnshus)"
+    "note": "Sagene samfunnshus; Kartverket: «Kristiansands gate 2, 0463 OSLO»"
   },
   {
     "address": "Mariboes gate 13, 0183 Oslo",
@@ -138,15 +106,6 @@
     "source": "nominatim",
     "checked": "2026-10-05",
     "osm": "node/2785550139"
-  },
-  {
-    "address": "Mariboes gate 13, 1. etg, Oslo",
-    "lat": 59.917188,
-    "lon": 10.751772,
-    "precision": "house",
-    "source": "kartverket",
-    "checked": "2026-10-25",
-    "note": "Kartverket: «Mariboes gate 13, 0183 OSLO»"
   },
   {
     "address": "N, Oslo",
@@ -202,15 +161,6 @@
     "osm": "node/6136458173"
   },
   {
-    "address": "Rolf Hofmos gate 34, 0655 Oslo, Norway",
-    "lat": 59.913195,
-    "lon": 10.788651,
-    "precision": "house",
-    "source": "nominatim",
-    "checked": "2026-11-19",
-    "osm": "node/6136458173"
-  },
-  {
     "address": "Schweigaardsgate 34 2b, Oslo",
     "lat": null,
     "lon": null,
@@ -225,15 +175,6 @@
     "precision": "house",
     "source": "nominatim",
     "checked": "2026-10-05",
-    "osm": "node/2790203301"
-  },
-  {
-    "address": "Thorvald Meyers gate 89, 0550 Oslo, Norway",
-    "lat": 59.9188,
-    "lon": 10.759222,
-    "precision": "house",
-    "source": "nominatim",
-    "checked": "2027-01-01",
     "osm": "node/2790203301"
   },
   {
@@ -280,15 +221,6 @@
     "source": "manual",
     "checked": "2026-10-05",
     "note": "Same as Uranienborgveien 28"
-  },
-  {
-    "address": "Vulkan 3, Oslo",
-    "lat": 59.921859,
-    "lon": 10.752072,
-    "precision": "house",
-    "source": "nominatim",
-    "checked": "2026-12-01",
-    "osm": "node/4069242207"
   },
   {
     "address": "Vulkan 5, 0178 Oslo",
