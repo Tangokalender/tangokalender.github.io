@@ -1,14 +1,5 @@
 [
   {
-    "address": "Oslo",
-    "lat": 59.91333,
-    "lon": 10.73897,
-    "precision": "street",
-    "source": "nominatim",
-    "checked": "2026-10-05",
-    "osm": "relation/406091"
-  },
-  {
     "address": "Ballplassveien 2, Oslo",
     "lat": 59.897673,
     "lon": 10.78215,
