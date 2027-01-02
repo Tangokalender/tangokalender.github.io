@@ -72,15 +72,6 @@
     "osm": "node/2788287632"
   },
   {
-    "address": "Karl Johans gt 1, Oslo",
-    "lat": 59.911377,
-    "lon": 10.749404,
-    "precision": "house",
-    "source": "nominatim",
-    "checked": "2026-10-05",
-    "osm": "node/8741102161"
-  },
-  {
     "address": "Kirkeveien 64A, 0364 Oslo",
     "lat": 59.929256,
     "lon": 10.71547,
